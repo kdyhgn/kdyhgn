@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./rilakkuma.svg" alt="バイクに乗るリラックマのアスキーアート" width="100%">
+  <img src="./bear.svg" alt="寝そべるリラックマのアスキーアート" width="100%">
 </p>
